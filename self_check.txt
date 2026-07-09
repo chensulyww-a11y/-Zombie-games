@@ -1,0 +1,10 @@
+Project Outbreak v0.0.23 自測 / 升級卡片與咖啡廳音樂修正報告
+
+PASS - JavaScript 語法檢查
+PASS - 模擬主畫面 / Guest 開始 / 升級卡片 / 遊戲流程
+PASS - 版本已更新 v0.0.23
+PASS - 升級文字安全換行
+PASS - 升級卡片加寬
+PASS - 背景音樂音量提高
+PASS - 咖啡廳音樂風格
+PASS - 原本遊戲功能仍保留
